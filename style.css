@@ -154,3 +154,19 @@ body {
   background-color: #e74c3c;
   color: white;
 }
+@media (max-width: 600px) {
+  .task-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .task-actions {
+    align-self: flex-end;
+  }
+}

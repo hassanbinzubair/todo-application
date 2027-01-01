@@ -85,3 +85,72 @@ body {
   background-color: #2c3e50;
   color: white;
 }
+/* Task List */
+.task-list {
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  background-color: #fdfdfd;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.task-text {
+  font-weight: 500;
+}
+/*  Priority Label */
+.badge {
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+  font-weight: bold;
+}
+
+.priority-high {
+  background-color: #e74c3c; /* High */
+}
+
+.priority-medium {
+  background-color: #f39c12; /* Medium */
+}
+
+.priority-low {
+  background-color: #2ecc71; /* Low */
+}
+
+/*Completed Tasks */
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #888888;
+}
+
+.due-date {
+  font-size: 12px;
+  color: #777;
+}
+
+/* Action Buttons */
+.btn-edit {
+  background-color: #3498db;
+  color: white;
+  margin-right: 5px;
+}
+
+.btn-delete {
+  background-color: #e74c3c;
+  color: white;
+}

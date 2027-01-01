@@ -10,5 +10,34 @@
     <header class="app-header">
       <h1>My Daily Tasks</h1>
     </header>
+    <main class="container">
+      <section class="form-section">
+        <form class="task-form" id="todo-form">
+          <div class="form-group">
+            <label for="task-title">Task Title</label>
+            <input
+              type="text"
+              name="task-title"
+              id="task-title"
+              placeholder="Enter Title of Task"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="due-date">Due Date:</label>
+            <input type="date" name="due-date" id="due-date" required />
+          </div>
+          <div class="form-group">
+            <label for="priority">Priority:</label>
+            <select id="priority">
+              <option value="Low">Low</option>
+              <option value="Medium">Medium</option>
+              <option value="High">High</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-add">Add Task</button>
+        </form>
+      </section>
+    </main>
   </body>
 </html>
